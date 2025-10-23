@@ -135,6 +135,7 @@ select:hover,
 .skills {
     min-width: 50%;
     order: 2;
+    gap: 20px;
     /* 📍 Свойства flexbox для расположения элементов с классом .label */
 }
 
